@@ -49,7 +49,7 @@ const { data: tagOptions } = await useAsyncData('tag-options', async () => {
   const { data, error } = await supabase.rpc('distinct_tags')
   if (error) throw error
 
-  const priority = ['all ages', 'touring', '21+', 'cover show', 'festival', '18+']
+  const priority = ['all ages', 'touring', '21+', 'benefit show', 'festival', '17+']
 
   return (data ?? []).filter(Boolean).sort((a, b) => {
     const aIndex = priority.indexOf(a)
