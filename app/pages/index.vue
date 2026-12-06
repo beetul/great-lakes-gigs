@@ -67,7 +67,7 @@ const { data: shows } = await useAsyncData('upcoming-shows', async () => {
   if (fromDate.value && toDate.value) {
     query = query.gte('show_date', fromDate.value).lte('show_date', toDate.value)
   } else {
-    query = query.gte('show_date', new Date().toISOString().split('T')[0])
+    query = query.gte('show_date', new Date().toLocaleDateString('en-CA', {timeZone: 'America/Chicago'}));
   }
 
   if (search.value) {

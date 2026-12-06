@@ -14,7 +14,7 @@ const { data: pastShows } = await useAsyncData('past-shows', async () => {
   let query = supabase
     .from('shows')
     .select('id, title, venue, show_date, show_time, price_display, organizer', { count: 'exact' })
-    .lt('show_date', new Date().toISOString().split('T')[0])
+    .lt('show_date', new Date().toLocaleDateString('en-CA', {timeZone: 'America/Chicago'}));
 
   if (search.value) {
     query = query.or(`title.ilike.%${search.value}%,venue.ilike.%${search.value}%`)
