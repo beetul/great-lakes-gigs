@@ -26,9 +26,6 @@ useSeoMeta({
           <p>
             Go out, be safe, and most importantly have fun.
           </p>
-          <p>
-            For any questions, shoot me a message on insta <a href="https://www.instagram.com/truecaffeine/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:underline">@truecaffeine</a> 
-          </p>
         </div>
       </div>
     </div>
